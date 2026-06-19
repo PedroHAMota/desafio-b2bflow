@@ -1,0 +1,9 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+# Arquivos de Configuração
+.env
+# Arquivos temporários
+__pycache__/
+*.pyc
